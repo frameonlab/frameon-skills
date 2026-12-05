@@ -1,0 +1,13 @@
+{
+  "name": "frameon",
+  "owner": { "name": "FrameOn", "url": "https://frameonlab.ai" },
+  "metadata": { "description": "Official FrameOn skills for Claude Code and other agents that read SKILL.md." },
+  "plugins": [
+    {
+      "name": "frameon",
+      "source": "./",
+      "description": "Project health, status reports, scope planning, hour logging and shared project memory, through the FrameOn MCP server.",
+      "category": "productivity"
+    }
+  ]
+}

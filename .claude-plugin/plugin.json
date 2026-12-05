@@ -1,0 +1,23 @@
+{
+  "name": "frameon",
+  "version": "1.0.0",
+  "description": "Skills that turn your AI assistant into a project manager with memory: diagnose a project, write a status report, plan scope into tasks, log hours and hand over what the team learned. Powered by the FrameOn MCP server.",
+  "author": {
+    "name": "FrameOn",
+    "url": "https://frameonlab.ai"
+  },
+  "homepage": "https://frameonlab.ai/en/mcp.html",
+  "repository": "https://github.com/frameonlab/frameon-skills",
+  "license": "MIT",
+  "keywords": [
+    "project-management",
+    "mcp",
+    "skills",
+    "agents",
+    "timesheet",
+    "wiki",
+    "project-memory"
+  ],
+  "privacyPolicyUrl": "https://frameonlab.ai/privacidade.html",
+  "icon": ".claude-plugin/icon.png"
+}
