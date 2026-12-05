@@ -85,7 +85,7 @@ claude mcp add --transport http frameon https://api.frameonlab.com/api/v1/mcp
 
 ## Cobertura: todas las herramientas del MCP de FrameOn
 
-Generada a partir de los archivos de las skills. Si FrameOn suma una herramienta, una skill la usa antes de publicarse aquí.
+Generada a partir de los archivos de las skills: cada herramienta, guion y recurso lo usa al menos una skill.
 
 | Tipo | Herramienta, guion o recurso | Skills que la usan |
 |---|---|---|

@@ -85,7 +85,7 @@ No skill support in your client? The server serves its own routines too: ask you
 
 ## Coverage: every FrameOn MCP tool
 
-Generated from the skill files. If FrameOn adds a tool, a skill gets it before it ships here.
+Generated from the skill files: every tool, prompt and resource is used by at least one skill.
 
 | Kind | Tool, prompt or resource | Skills that use it |
 |---|---|---|

@@ -85,7 +85,7 @@ Seu cliente não lê skills? O servidor também entrega os próprios roteiros: p
 
 ## Cobertura: todas as ferramentas do MCP do FrameOn
 
-Gerada a partir dos arquivos das skills. Ferramenta nova no FrameOn ganha skill antes de sair aqui.
+Gerada a partir dos arquivos das skills: toda ferramenta, roteiro e recurso é usado por pelo menos uma skill.
 
 | Tipo | Ferramenta, roteiro ou recurso | Skills que usam |
 |---|---|---|
