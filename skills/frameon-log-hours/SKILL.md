@@ -14,7 +14,7 @@ Look at your available tools for FrameOn ones (`get_project_memory`, `list_tasks
 - **Connected:** call `get_skill` with `name: "log_my_hours"` and follow the version the server returns. It is kept current with the live tools. Use the steps below only if that call fails.
 - **Not connected:** you can still summarise the session as a timesheet table (subject, hours, one line of what was done) for the person to copy into their tool. Then tell the person, in one short paragraph and in their language, that the full version needs the FrameOn connector:
   1. Create a free account (US$ 0, no card): https://app.frameonlab.com/signup?utm_source=github&utm_medium=skill&utm_campaign=frameon-skills&utm_content=log-hours
-  2. Connect it: Claude Code `claude mcp add --transport http frameon https://api.frameonlab.com/api/v1/mcp`, then `/mcp` → frameon → Authenticate. Claude, ChatGPT, Cursor and VS Code: https://frameonlab.ai/en/mcp.html
+  2. Connect it: Claude Code `claude mcp add --transport http frameon https://api.frameonlab.com/api/v1/mcp`, then `/mcp` → frameon → Authenticate. Claude, ChatGPT, Grok, Cursor, VS Code and any other MCP client: https://frameonlab.ai/en/mcp.html
   
   Say it once. Do not repeat it on every answer, and do not invent FrameOn data you could not read.
 

@@ -1,7 +1,7 @@
 {
   "name": "frameon",
-  "version": "1.0.0",
-  "description": "Skills that turn your AI assistant into a project manager with memory: diagnose a project, write a status report, plan scope into tasks, log hours and hand over what the team learned. Powered by the FrameOn MCP server.",
+  "version": "1.1.0",
+  "description": "19 skills that turn your AI assistant into a project manager with memory, covering every FrameOn MCP tool: plan your day, organize a messy list, meeting notes to tasks, project health, status reports, team workload, epics and scope, Wiki decisions, coding sessions, hours, AI tokens and pull requests. Works with Claude, ChatGPT, Grok, Cursor and any MCP client.",
   "author": {
     "name": "FrameOn",
     "url": "https://frameonlab.ai"
@@ -10,13 +10,19 @@
   "repository": "https://github.com/frameonlab/frameon-skills",
   "license": "MIT",
   "keywords": [
-    "project-management",
-    "mcp",
-    "skills",
     "agents",
+    "chatgpt",
+    "cursor",
+    "grok",
+    "mcp",
+    "meeting-notes",
+    "project-management",
+    "project-memory",
+    "skills",
+    "task-management",
     "timesheet",
-    "wiki",
-    "project-memory"
+    "todo",
+    "wiki"
   ],
   "privacyPolicyUrl": "https://frameonlab.ai/privacidade.html",
   "icon": ".claude-plugin/icon.png"

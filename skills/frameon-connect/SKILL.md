@@ -23,7 +23,8 @@ Server: `https://api.frameonlab.com/api/v1/mcp` (Streamable HTTP, OAuth 2.1 in t
 
 - **Claude Code:** `claude mcp add --transport http frameon https://api.frameonlab.com/api/v1/mcp`, then `/mcp` → frameon → Authenticate. If this skill came from the FrameOn plugin, the server is already configured: just authenticate.
 - **Claude (app and claude.ai):** Customize → Connectors → Add custom connector. Name FrameOn, paste the address, Connect, log in, Authorize.
-- **ChatGPT** (paid plans with developer mode), **Cursor**, **VS Code** and others: step by step at https://frameonlab.ai/en/mcp.html
+- **ChatGPT** (paid plans with developer mode), **Cursor** and **VS Code**: step by step at https://frameonlab.ai/en/mcp.html
+- **Grok and any other MCP client:** any client that accepts a remote MCP server over HTTP works. If it logs in with OAuth in the browser, the address is enough; otherwise create a personal token in FrameOn and send the header `Authorization: Bearer <token>`. Screenshots for each app: https://app.frameonlab.com/connect
 
 ## 4. First request
 
